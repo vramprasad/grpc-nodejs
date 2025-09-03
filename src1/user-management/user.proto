@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+service UserService {
+  rpc GetShipmentAddress(UserRequest) returns (ShipmentAddress);
+}
+
+message UserRequest {
+  string userId = 1;
+}
+
+message ShipmentAddress {
+  string address = 1;
+}

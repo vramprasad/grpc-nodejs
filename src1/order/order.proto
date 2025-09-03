@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+service OrderService {
+  rpc PlaceOrder(OrderRequest) returns (OrderResponse);
+}
+
+message OrderRequest {
+  string userId = 1;
+  string address = 2;
+}
+
+message OrderResponse {
+  string confirmation = 1;
+}

@@ -1,0 +1,14 @@
+// service.proto
+syntax = "proto3";
+
+package service;
+
+service Service1 {
+    rpc getResponse(Empty) returns (Response);
+}
+
+message Empty {}
+
+message Response {
+    string message = 1;
+}
